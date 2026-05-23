@@ -1,0 +1,17 @@
+ili9431\lv_bidi.o: lvgl\src\misc\lv_bidi.c
+ili9431\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+ili9431\lv_bidi.o: lvgl\src\misc\lv_bidi.h
+ili9431\lv_bidi.o: lvgl\src\misc\../lv_conf_internal.h
+ili9431\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+ili9431\lv_bidi.o: lvgl\src\misc\../lv_conf_kconfig.h
+ili9431\lv_bidi.o: .\lvgl\examples\porting\../../lv_conf.h
+ili9431\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+ili9431\lv_bidi.o: lvgl\src\misc\lv_txt.h
+ili9431\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+ili9431\lv_bidi.o: lvgl\src\misc\lv_area.h
+ili9431\lv_bidi.o: lvgl\src\misc\../font/lv_font.h
+ili9431\lv_bidi.o: lvgl\src\misc\../font/lv_symbol_def.h
+ili9431\lv_bidi.o: lvgl\src\misc\lv_printf.h
+ili9431\lv_bidi.o: lvgl\src\misc\lv_types.h
+ili9431\lv_bidi.o: lvgl\src\misc\../misc/lv_mem.h
+ili9431\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h

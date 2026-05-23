@@ -1,0 +1,11 @@
+lvgl\lv_ll.o: lv\src\misc\lv_ll.c
+lvgl\lv_ll.o: lv\src\misc\lv_ll.h
+lvgl\lv_ll.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+lvgl\lv_ll.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+lvgl\lv_ll.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+lvgl\lv_ll.o: lv\src\misc\lv_mem.h
+lvgl\lv_ll.o: lv\src\misc\../lv_conf_internal.h
+lvgl\lv_ll.o: lv\src\misc\../lv_conf_kconfig.h
+lvgl\lv_ll.o: ./lv/examples/porting/../../lv_conf.h
+lvgl\lv_ll.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h
+lvgl\lv_ll.o: lv\src\misc\lv_types.h

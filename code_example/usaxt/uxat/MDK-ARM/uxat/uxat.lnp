@@ -1,0 +1,27 @@
+--cpu=Cortex-M4.fp
+"uxat\startup_stm32f411xe.o"
+"uxat\main.o"
+"uxat\gpio.o"
+"uxat\usart.o"
+"uxat\stm32f4xx_it.o"
+"uxat\stm32f4xx_hal_msp.o"
+"uxat\stm32f4xx_hal_uart.o"
+"uxat\stm32f4xx_hal_rcc.o"
+"uxat\stm32f4xx_hal_rcc_ex.o"
+"uxat\stm32f4xx_hal_flash.o"
+"uxat\stm32f4xx_hal_flash_ex.o"
+"uxat\stm32f4xx_hal_flash_ramfunc.o"
+"uxat\stm32f4xx_hal_gpio.o"
+"uxat\stm32f4xx_hal_dma_ex.o"
+"uxat\stm32f4xx_hal_dma.o"
+"uxat\stm32f4xx_hal_pwr.o"
+"uxat\stm32f4xx_hal_pwr_ex.o"
+"uxat\stm32f4xx_hal_cortex.o"
+"uxat\stm32f4xx_hal.o"
+"uxat\stm32f4xx_hal_exti.o"
+"uxat\system_stm32f4xx.o"
+"uxat\user_usart.o"
+--strict --scatter "uxat\uxat.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "uxat.map" -o uxat\uxat.axf

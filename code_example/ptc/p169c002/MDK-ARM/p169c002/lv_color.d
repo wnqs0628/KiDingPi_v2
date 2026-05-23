@@ -1,0 +1,13 @@
+p169c002\lv_color.o: LVGL\src\misc\lv_color.c
+p169c002\lv_color.o: LVGL\src\misc\lv_color.h
+p169c002\lv_color.o: LVGL\src\misc\../lv_conf_internal.h
+p169c002\lv_color.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+p169c002\lv_color.o: LVGL\src\misc\../lv_conf_kconfig.h
+p169c002\lv_color.o: .\LVGL\examples\porting\../../lv_conf.h
+p169c002\lv_color.o: LVGL\src\misc\lv_assert.h
+p169c002\lv_color.o: LVGL\src\misc\lv_log.h
+p169c002\lv_color.o: LVGL\src\misc\lv_types.h
+p169c002\lv_color.o: LVGL\src\misc\lv_mem.h
+p169c002\lv_color.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+p169c002\lv_color.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h
+p169c002\lv_color.o: LVGL\src\misc\lv_math.h

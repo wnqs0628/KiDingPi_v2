@@ -1,0 +1,10 @@
+oled\inv_mpu_dmp_motion_driver.o: app\eMPL\inv_mpu_dmp_motion_driver.c
+oled\inv_mpu_dmp_motion_driver.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdio.h
+oled\inv_mpu_dmp_motion_driver.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+oled\inv_mpu_dmp_motion_driver.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+oled\inv_mpu_dmp_motion_driver.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h
+oled\inv_mpu_dmp_motion_driver.o: E:\keil5\ARM\ARMCC\Bin\..\include\math.h
+oled\inv_mpu_dmp_motion_driver.o: app\eMPL\inv_mpu.h
+oled\inv_mpu_dmp_motion_driver.o: app\eMPL\inv_mpu_dmp_motion_driver.h
+oled\inv_mpu_dmp_motion_driver.o: app\eMPL\dmpKey.h
+oled\inv_mpu_dmp_motion_driver.o: app\eMPL\dmpmap.h

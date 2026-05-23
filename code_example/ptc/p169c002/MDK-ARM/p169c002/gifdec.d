@@ -1,0 +1,16 @@
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\gifdec.c
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\gifdec.h
+p169c002\gifdec.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/lv_fs.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/../lv_conf_internal.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/../lv_conf_kconfig.h
+p169c002\gifdec.o: .\LVGL\examples\porting\../../lv_conf.h
+p169c002\gifdec.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/lv_log.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/lv_types.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/lv_mem.h
+p169c002\gifdec.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+p169c002\gifdec.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/lv_color.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/lv_assert.h
+p169c002\gifdec.o: LVGL\src\extra\libs\gif\../../../misc/lv_math.h

@@ -1,0 +1,17 @@
+p169c002\lv_bidi.o: LVGL\src\misc\lv_bidi.c
+p169c002\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+p169c002\lv_bidi.o: LVGL\src\misc\lv_bidi.h
+p169c002\lv_bidi.o: LVGL\src\misc\../lv_conf_internal.h
+p169c002\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+p169c002\lv_bidi.o: LVGL\src\misc\../lv_conf_kconfig.h
+p169c002\lv_bidi.o: .\LVGL\examples\porting\../../lv_conf.h
+p169c002\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+p169c002\lv_bidi.o: LVGL\src\misc\lv_txt.h
+p169c002\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+p169c002\lv_bidi.o: LVGL\src\misc\lv_area.h
+p169c002\lv_bidi.o: LVGL\src\misc\../font/lv_font.h
+p169c002\lv_bidi.o: LVGL\src\misc\../font/lv_symbol_def.h
+p169c002\lv_bidi.o: LVGL\src\misc\lv_printf.h
+p169c002\lv_bidi.o: LVGL\src\misc\lv_types.h
+p169c002\lv_bidi.o: LVGL\src\misc\../misc/lv_mem.h
+p169c002\lv_bidi.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h

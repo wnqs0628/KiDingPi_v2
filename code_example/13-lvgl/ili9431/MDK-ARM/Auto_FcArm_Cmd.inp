@@ -1,0 +1,4 @@
+lvgl\src\core\lv_core.mk,
+lvgl\src\extra\lv_extra.mk,
+lvgl\src\extra\README.md 
+TO lvgl.h RTE NOPRINT

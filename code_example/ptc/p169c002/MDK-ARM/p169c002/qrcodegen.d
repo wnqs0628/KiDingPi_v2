@@ -1,0 +1,15 @@
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\qrcodegen.c
+p169c002\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+p169c002\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+p169c002\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\qrcodegen.h
+p169c002\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+p169c002\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+p169c002\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\../../../misc/lv_assert.h
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\../../../misc/../lv_conf_internal.h
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\../../../misc/../lv_conf_kconfig.h
+p169c002\qrcodegen.o: .\LVGL\examples\porting\../../lv_conf.h
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\../../../misc/lv_log.h
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\../../../misc/lv_types.h
+p169c002\qrcodegen.o: LVGL\src\extra\libs\qrcode\../../../misc/lv_mem.h

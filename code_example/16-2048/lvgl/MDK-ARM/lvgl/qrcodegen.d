@@ -1,0 +1,15 @@
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\qrcodegen.c
+lvgl\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\limits.h
+lvgl\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
+lvgl\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\string.h
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\qrcodegen.h
+lvgl\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
+lvgl\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+lvgl\qrcodegen.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\../../../misc/lv_assert.h
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\../../../misc/../lv_conf_internal.h
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\../../../misc/../lv_conf_kconfig.h
+lvgl\qrcodegen.o: ./lv/examples/porting/../../lv_conf.h
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\../../../misc/lv_log.h
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\../../../misc/lv_types.h
+lvgl\qrcodegen.o: lv\src\extra\libs\qrcode\../../../misc/lv_mem.h

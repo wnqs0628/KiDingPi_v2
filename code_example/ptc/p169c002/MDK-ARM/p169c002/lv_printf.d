@@ -1,0 +1,10 @@
+p169c002\lv_printf.o: LVGL\src\misc\lv_printf.c
+p169c002\lv_printf.o: LVGL\src\misc\lv_printf.h
+p169c002\lv_printf.o: LVGL\src\misc\../lv_conf_internal.h
+p169c002\lv_printf.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+p169c002\lv_printf.o: LVGL\src\misc\../lv_conf_kconfig.h
+p169c002\lv_printf.o: .\LVGL\examples\porting\../../lv_conf.h
+p169c002\lv_printf.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdarg.h
+p169c002\lv_printf.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+p169c002\lv_printf.o: LVGL\src\misc\lv_types.h
+p169c002\lv_printf.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdbool.h
